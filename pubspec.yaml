@@ -1,0 +1,44 @@
+name: project_bijikopi
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0 # Versi umum yang stabil
+
+flutter:
+  uses-material-design: true
+
+  # --- PERUBAHAN UTAMA DI SINI ---
+  # Bagian ini diaktifkan untuk mendaftarkan folder gambar Anda.
+  # Pastikan indentasi (spasi di awal) sudah benar.
+  assets:
+    - assets/logo.png
+    - assets/menu_images/red_velvet.png
+    - assets/menu_images/croissant.png
+    - assets/menu_images/espresso.png
+    - assets/menu_images/matcha.png
+    - assets/categories/makanan.png
+    - assets/categories/minuman.png
+
+  # Contoh jika Anda ingin menambahkan font kustom (misal: Poppins)
+  # 1. Buat folder 'fonts' di root project.
+  # 2. Masukkan file font (.ttf) ke dalamnya.
+  # 3. Aktifkan bagian di bawah ini.
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: fonts/Poppins-Regular.ttf
+  #       - asset: fonts/Poppins-Bold.ttf
+  #         weight: 700
